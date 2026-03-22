@@ -1,0 +1,13 @@
+# Build artifacts
+obj/
+bin/
+# Editor settings
+.vscode/
+# Compiled objects
+*.o
+# Temp files
+*.sublime-project
+*.sublime-workspace
+*~
+# Executable
+pixel_sim
